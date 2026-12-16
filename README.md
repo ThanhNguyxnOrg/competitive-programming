@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/competitive-programming-logo-512.png" alt="competitive-programming logo" width="200" />
+</p>
+
 # Competitive Programming Archive
 
 Solutions are synchronized by [Competitive Programming Sync](https://github.com/marketplace/actions/competitive-programming-sync). The workflow runs at **00:20 UTC** and can also be run manually from the **Actions** tab.
