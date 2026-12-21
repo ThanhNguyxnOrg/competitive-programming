@@ -49013,7 +49013,7 @@
   },
   "migration": {
     "[\"codeforces\", \"https://codeforces.com\", \"thanhnguyxn07\", \"layout\"]": {
-      "statement": "platforms/codeforces/contests/619577-contest-619577/B-friends-and-subsequences/README.md",
+      "statement": "platforms/codeforces/contests/619577-contest-619577/C-strip/README.md",
       "statement_refresh": "platforms/codeforces/contests/2292-codeforces-round-1138-div-3/H-missed-call/README.md"
     },
     "[\"hackerrank\", \"https://www.hackerrank.com\", \"thanhnguyxn\", \"layout\"]": {
